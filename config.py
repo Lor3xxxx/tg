@@ -1,0 +1,2 @@
+# config.py
+TOKEN = "8485466022:AAHf9ISSNEOLfZiPMjhIqo4ssCNeeJ334IM"
